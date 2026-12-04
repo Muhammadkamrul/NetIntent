@@ -1,6 +1,9 @@
 # NetIntent: Leveraging Large Language Models for End-to-End Intent-Based SDN Automation
 Published in IEEE Open Journal of the Communications Society (OJ-COMS)
+入门指导：
+对照readme，选ONOS+mininet，下载本地小模型来仿真尝试理解SDN网络控制器和该系统功能
 
+文献地址：
 Journal paper link: https://ieeexplore.ieee.org/document/11293797
 
 Arxiv paper link: https://arxiv.org/abs/2507.14398
